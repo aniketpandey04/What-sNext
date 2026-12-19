@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "What'sNext",
+    "slug": "whatsnext",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "whatsnext",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.whatsnext"
+    },
+    "android": {
+      "package": "com.example.whatsnext",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

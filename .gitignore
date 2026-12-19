@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+.test-dist/
+dist/
+web-build/
+.env 
+.env.*
+.env.local
+*.log
+*.tsbuildinfo
+expo-env.d.ts
+android/
+ios/

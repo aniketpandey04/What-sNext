@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "bundler",
+    "outDir": ".test-dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0",
+    "types": ["node"]
+  },
+  "include": [
+    "src/lib/dates.ts",
+    "src/types/models.ts",
+    "src/data/motivation.ts",
+    "src/services/recurrence.ts",
+    "src/services/reminders.ts",
+    "src/services/streaks.ts",
+    "src/services/reports.ts",
+    "src/services/badges.ts",
+    "src/services/backup.ts",
+    "src/services/aiCoach.ts",
+    "__tests__/**/*.ts"
+  ]
+}
