@@ -10,4 +10,6 @@ web-build/
 *.tsbuildinfo
 expo-env.d.ts
 android/
-ios/
+ios/ 
+supabase/.temp/
+
